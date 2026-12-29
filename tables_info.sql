@@ -3,7 +3,7 @@
 -- School.Students for DDL operations (create, alter, sp_rename, truncate, drop)
 -- School.Teachers for DML operations (insert, update, delete)
 -- School.Drivers for DQL operations (select, distinct, where, order by, top, offset-fetch)
-
+-- College.Students for aggregate functions (min, max, sum, avg, count)
 
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
@@ -57,4 +57,26 @@ values
 (601, 'Fathima', 'Night', 35000);
 
 select * from Drivers;
+-- ============================================================================================================
+-- 4) Students table : 
+
+create database College;
+
+use College;
+
+create table Students (
+id int, name varchar(255), branch varchar(255), marks int);
+
+insert into students (id, name, branch, marks)
+values
+(101, 'Anusha', 'ECE', 99),
+(102, 'Bindhu', 'ECE', 32),
+(103, 'Chitra', 'ECE', 75),
+(104, 'Divya', 'ECE', 25),
+(201, 'Eesha', 'Mech', 17),
+(202, 'Fathima', 'Mech', 84),
+(203, 'Ganga', 'Mech', 35),
+(204, 'Harika', 'Mech', 10);
+
+select * from students;
 -- ============================================================================================================
