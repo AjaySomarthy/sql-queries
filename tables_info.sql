@@ -2,6 +2,7 @@
 
 -- School.Students for DDL operations (create, alter, sp_rename, truncate, drop)
 -- School.Teachers for DML operations (insert, update, delete)
+-- School.Drivers for DQL operations (select, distinct, where, order by, top, offset-fetch)
 
 
 -- ------------------------------------------------------------------------------------------------------------
@@ -36,4 +37,24 @@ values
 (4, 'Divya', 'Maths');
 
 select * from Teachers;
+-- ============================================================================================================
+-- 3) Drivers table : 
+
+create table Drivers (
+id int,
+name varchar(255),
+shift varchar(255),
+salary int);
+
+insert into Drivers (id, name, shift, salary)
+values
+(101, 'Anusha', 'Day', 60500),
+(201, 'Bindhu', 'Day', 55000),
+(101, 'Anusha', 'Day', 60500),
+(301, 'Chitra', 'Day', 50000),
+(401, 'Divya', 'Night', 45000),
+(501, 'Eesha', 'Night', 45000),
+(601, 'Fathima', 'Night', 35000);
+
+select * from Drivers;
 -- ============================================================================================================
