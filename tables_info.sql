@@ -3,10 +3,17 @@
 -- School.Students for DDL operations (create, alter, sp_rename, truncate, drop)
 -- School.Teachers for DML operations (insert, update, delete)
 -- School.Drivers for DQL operations (select, distinct, where, order by, top, offset-fetch)
+
 -- College.Students for aggregate functions (min, max, sum, avg, count)
+-- College.students_data for joins (inner, left, right, cross, and self joins)
+-- College.department_data for joins (inner, left, right, cross, and self joins)
 
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
+
+create database School;
+
+use School;
 
 create table Students (
 id int,
@@ -24,6 +31,8 @@ select * from Students;
 -- ============================================================================================================
 -- 2) Teachers table :
 
+use School;
+
 create table Teachers (
 id int,
 name varchar(100),
@@ -39,6 +48,8 @@ values
 select * from Teachers;
 -- ============================================================================================================
 -- 3) Drivers table : 
+
+use School;
 
 create table Drivers (
 id int,
@@ -79,4 +90,38 @@ values
 (204, 'Harika', 'Mech', 10);
 
 select * from students;
+-- ============================================================================================================
+-- 5) students_data table :
+
+use College;
+
+create table students_data (
+student_id int,
+student_name varchar(255),
+student_marks int);
+
+insert into students_data
+values
+(101, 'Anusha', 90),
+(201, 'Bindhu', 80),
+(301, 'Chitra', 50);
+
+select * from students_data;
+-- ============================================================================================================
+-- 6) department_data table :
+
+use College;
+
+create table department_data (
+dept_id int,
+dept_name varchar(255));
+
+insert into department_data 
+values
+(101, 'Sales'),
+(201, 'Banking'),
+(101, 'Marketing'),
+(401, 'Finance');
+
+select * from department_data;
 -- ============================================================================================================
