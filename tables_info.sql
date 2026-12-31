@@ -8,6 +8,9 @@
 -- College.students_data for joins (inner, left, right, cross, and self joins)
 -- College.department_data for joins (inner, left, right, cross, and self joins)
 
+-- Company.developers_data for combining data operations (union, union all)
+-- Company.testers_data for combining data operations (union, union all)
+
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
@@ -124,4 +127,41 @@ values
 (401, 'Finance');
 
 select * from department_data;
+-- ============================================================================================================
+-- 7) developers_data table :
+
+create database Company;
+
+use Company;
+
+create table developers_data (
+dev_id int,
+dev_name varchar(255),
+dev_salary int);
+
+insert into developers_data 
+values
+(101, 'Anusha', 55000),
+(201, 'Bindhu', 45000),
+(201, 'Bindhu', 45000),
+(301, 'Chitra', 30000);
+
+select * from developers_data;
+-- ============================================================================================================
+-- 8) testers_data table :
+
+use Company;
+
+create table testers_data (
+test_id int,
+test_name varchar(255),
+test_salary int);
+
+insert into testers_data 
+values
+(301, 'Chitra', 30000),
+(401, 'Divya', 25000),
+(501, 'Eesha', 25000);
+
+select * from testers_data;
 -- ============================================================================================================
