@@ -11,6 +11,8 @@
 -- Company.developers_data for combining data operations (union, union all)
 -- Company.testers_data for combining data operations (union, union all)
 
+-- Persons.persons_data for constraints and keys (not null, unique, primary key, check, default, auto_increment)
+
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
@@ -79,7 +81,10 @@ create database College;
 use College;
 
 create table Students (
-id int, name varchar(255), branch varchar(255), marks int);
+id int,
+name varchar(255),
+branch varchar(255),
+marks int);
 
 insert into students (id, name, branch, marks)
 values
@@ -164,4 +169,23 @@ values
 (501, 'Eesha', 25000);
 
 select * from testers_data;
+-- ============================================================================================================
+-- 9) persons_data table :
+
+create database Persons;
+
+use Persons;
+
+create table persons_data (
+id int,
+name varchar(255),
+age int,
+area varchar(255));
+
+insert into persons_data (id, name, age, area)
+values
+(1, 'Anusha', 20, 'Ahmedabad'),
+(2, 'Bindhu', 21, 'Bangalore');
+
+select * from persons_data;
 -- ============================================================================================================
