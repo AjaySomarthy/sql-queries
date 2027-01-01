@@ -16,6 +16,8 @@
 -- Institute.Students for window functions (row_number(), rank(), dense_rank())
 -- Institute.Students for Comments (single-line comment, multi-line comment)
 -- Institute.Teachers for null values (is null, is not null)
+
+-- School.Drivers for operators (arithmetic operators, comparison operators, logical operators)
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
