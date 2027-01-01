@@ -14,6 +14,8 @@
 -- Persons.persons_data for constraints and keys (not null, unique, primary key, check, default, auto_increment)
 
 -- Institute.Students for window functions (row_number(), rank(), dense_rank())
+-- Institute.Students for Comments (single-line comment, multi-line comment)
+-- Institute.Teachers for null values (is null, is not null)
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
@@ -217,4 +219,21 @@ values
 (202, 'Fathima', 'Mech', 92);
 
 select * from Students;
+-- ============================================================================================================
+-- 11) Teachers table : 
+
+use Institute;
+
+create table Teachers (
+name varchar(255),
+salary int);
+
+insert into Teachers (name, salary)
+values
+('Anusha', 55000),
+('Bindhu', null),
+(null, 35000),
+(null, null);
+
+select * from Teachers;
 -- ============================================================================================================
