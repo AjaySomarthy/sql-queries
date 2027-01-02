@@ -18,6 +18,10 @@
 -- Institute.Teachers for null values (is null, is not null)
 
 -- School.Drivers for operators (arithmetic operators, comparison operators, logical operators)
+-- Company.developers_data for combining data operations (logical operators)
+
+-- Products.books_data for logical operators (any, all, exists)
+-- Products.clothes_data for logical operators (any, all, exists)
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
@@ -238,4 +242,81 @@ values
 (null, null);
 
 select * from Teachers;
+-- ============================================================================================================
+-- 12) books_data table :
+
+create database Products;
+
+use Products;
+
+create table books_data (
+book_id int,
+book_name varchar(255),
+book_cost int,
+book_area varchar(255));
+
+insert into books_data 
+values
+(1, 'C', 100, 'Hyderabad'),
+(2, 'Java', 200, 'Bangalore'),
+(3, 'Python', 300, 'Mumbai'),
+(4, 'R', 400, 'Chennai'),
+(5, 'Scala', 500, 'Delhi');
+
+select * from books_data;
+-- ============================================================================================================
+-- 13) clothes_data table :
+
+use Products;
+
+create table clothes_data (
+clothes_id int,
+clothes_name varchar(255),
+clothes_area varchar(255));
+
+insert into clothes_data 
+values
+(6, 'Shirt', 'Mumbai'),
+(7, 'Pant', 'Kolkata'),
+(8, 'Baniyan', 'Hyderabad'),
+(9, 'Hoodie', 'Pune');
+
+select * from clothes_data;
+-- ============================================================================================================
+-- 14) pens_data table :
+
+use Products;
+
+create table pens_data (
+pen_id int,
+pen_name varchar(255),
+pen_area varchar(255));
+
+insert into pens_data 
+values
+(6, 'White Pen', 'Delhi'),
+(7, 'Black Pen', 'Chennai'),
+(8, 'Blue Pen', 'Mumbai'),
+(9, 'Red Pen', 'Bangalore'),
+(10, 'Green Pen', 'Hyderabad');
+
+select * from pens_data;
+-- ============================================================================================================
+-- 15) workers_data table : 
+
+use Products;
+
+create table workers_data (
+worker_id int,
+worker_name varchar(255),
+worker_salary int,
+worker_expenses int);
+
+insert into workers_data
+values
+(1, 'Anusha', 55000, 15000),
+(2, 'Bindhu', 40000, null),
+(3, 'Chitra', 30000, 10000);
+
+select * from workers_data;
 -- ============================================================================================================
