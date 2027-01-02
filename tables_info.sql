@@ -22,6 +22,10 @@
 
 -- Products.books_data for logical operators (any, all, exists)
 -- Products.clothes_data for logical operators (any, all, exists)
+-- products.pens_data for logical operators (any, all, exists)
+
+-- Persons.persons_data_1 for database objects (indexes, views)
+-- School.Students for database objects (stored procedures)
 -- ------------------------------------------------------------------------------------------------------------
 -- 1) Students table :
 
@@ -319,4 +323,23 @@ values
 (3, 'Chitra', 30000, 10000);
 
 select * from workers_data;
+-- ============================================================================================================
+-- 16) persons_data_1 table :
+
+use Persons;
+
+create table persons_data_1 (
+id int,
+name varchar(255),
+age int,
+area varchar(255));
+
+insert into persons_data_1 (id, name, age, area)
+values
+(1, 'Anusha', 21, 'Ahmedabad'),
+(2, 'Bindhu', 22, 'Bangalore'),
+(3, 'Chitra', 23, 'Chennai'),
+(1, 'Anusha', 21, 'Ahmedabad');
+
+select * from persons_data_1;
 -- ============================================================================================================
